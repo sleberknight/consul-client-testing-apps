@@ -3,8 +3,9 @@ specifically to test the behavior of different `ConsulFailoverStrategy` implemen
 
 It is basically just some small "main" apps that you can run.
 
-Note that it depends on consul-client 1.5.0-SNAPSHOT as of this writing, so you will first need to install it.
-And make sure to switch to a PR branch before installing if you are testing a new implementation.
+Note that it depends on a released version of consul-client (see the pom.xml). To test an implementation that is not
+yet released, switch to the appropriate branch in consul-client and install it locally, and then change the
+consul-client version in the pom.xml to match.
 
 Alternatively, copy and paste the Java files directly into `consul-client` in the same package (
 `org.kiwiproject.consul`), and copy the `logback.xml` into `src/main/resources`. Again, to test a new failover strategy
