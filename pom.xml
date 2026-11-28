@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.kiwiproject</groupId>
         <artifactId>kiwi-parent</artifactId>
-        <version>3.0.21</version>
+        <version>3.0.46</version>
     </parent>
 
     <artifactId>consul-client-testing-apps</artifactId>
@@ -14,7 +14,7 @@
     <packaging>jar</packaging>
 
     <properties>
-        <kiwi-bom.version>2.0.20</kiwi-bom.version>
+        <kiwi-bom.version>3.3.6</kiwi-bom.version>
     </properties>
 
         <dependencyManagement>
@@ -34,7 +34,7 @@
         <dependency>
             <groupId>org.kiwiproject</groupId>
             <artifactId>consul-client</artifactId>
-            <version>1.5.0-SNAPSHOT</version>
+            <version>1.12.2</version>
         </dependency>
 
          <dependency>
